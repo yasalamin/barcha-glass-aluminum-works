@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /.env
+Disallow: /.env.example
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /.git/
+
+Sitemap: https://barchaglass.com/sitemap.xml
