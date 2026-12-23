@@ -111,7 +111,7 @@ export const BRANCH_LOCATIONS: BranchLocation[] = [
     whatsappNumber: PRIMARY_WHATSAPP_NUMBER,
     mapEmbedUrl:
       'https://maps.google.com/maps?q=Bercha+Glass+House+and+Aluminum+Works+N-35+Gilgit+Pakistan&t=&z=14&ie=UTF8&iwloc=&output=embed',
-    directionsUrl: 'https://maps.app.goo.gl/L6AYTa23w3xNAu1p',
+    directionsUrl: 'https://maps.app.goo.gl/wSmWk3Z9cdhE2t5U9',
   },
 ];
 
